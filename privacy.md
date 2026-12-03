@@ -5,7 +5,7 @@ permalink: /privacy
 ---
 
 
-_Last updated: December 2, 2026_
+_Last updated: December 3, 2026_
 
 Milestone ("we", "us") is a fitness goal app operated by Teefy Mulcahy, Michigan, United States. This policy explains what we collect, why, and the choices you have. Questions: support.milestone.ai@gmail.com.
 
@@ -19,8 +19,8 @@ Injuries, limitations and fitness levels can be health-related. We only use them
 **Your plan and progress**
 The plan we generate for you, which tasks you've checked off, and your reminder settings.
 
-**Your account (optional)**
-If you create a profile with Sign in with Apple or Google, we receive an account identifier, your email address (which may be an Apple private relay address if you choose "Hide My Email"), and your name if you share it.
+**Your account**
+To build a plan, you sign in with Apple or Google. We receive an account identifier, your email address (which may be an Apple private relay address if you choose "Hide My Email"), and your name if you share it.
 
 **Purchases**
 If you subscribe to Milestone Premium, Apple or Google processes the payment. We never see your card details. Our subscription provider, RevenueCat, receives purchase records (product, dates, status) linked to an anonymous ID or, if you're signed in, your account ID.
@@ -30,11 +30,11 @@ We don't use advertising or ad tracking, we don't track your location, and we do
 
 ## How we use it
 
-- To create your personalized plan. Your onboarding answers are sent to our server and to our AI provider, Anthropic, which generates the plan.
+- To create your personalized plan. With your permission, given in the app before your plan is built, your onboarding answers are sent to our server and to our AI provider, Anthropic, which generates the plan. Anthropic processes them to provide this service and does not use them to train its models.
 - To show your trail, streaks and XP, and to schedule workout reminders. Reminders are scheduled on your device.
 - If you have an account: to save your progress and restore it on other devices.
 - To provide and verify your Premium subscription.
-- To keep the service secure, for example rate limiting to prevent abuse.
+- To keep the service secure and safe, for example rate limiting to prevent abuse, and declining requests that aren't fitness goals or that mention self-harm (we point you to crisis support instead).
 
 ## Who we share it with
 
@@ -43,7 +43,7 @@ We share data only with the service providers needed to run the app:
 | Provider | What they receive | Why |
 |---|---|---|
 | Anthropic | Your onboarding answers | Generating your plan |
-| Supabase | Account details, profile, plan and progress (only if you create an account) | Storing your account |
+| Supabase | Account details, profile, plan and progress | Storing your account |
 | RevenueCat | Purchase records and an app user ID | Managing subscriptions |
 | Apple / Google | Sign-in and payment details, under their own privacy policies | Sign-in and payments |
 | Render | Requests to our server, including IP addresses in logs | Running our server |
@@ -52,9 +52,7 @@ We may disclose information if required by law, or to protect the rights and saf
 
 ## Where your data lives and how long we keep it
 
-Without an account, your profile, plan and progress stay on your device until you choose "Start over" or uninstall the app.
-
-With an account, we keep your data until you delete your account. **Settings → Delete account** permanently deletes your account and the data stored with it. Purchase records may be kept by Apple, Google and RevenueCat as required for their own records and the law.
+Your profile, plan and progress are stored on your device and in your account. We keep them until you delete your account. **Settings → Delete account** permanently deletes your account and the data stored with it. Purchase records may be kept by Apple, Google and RevenueCat as required for their own records and the law.
 
 Our server and account database are hosted in the United States, so your information is processed and stored there.
 
