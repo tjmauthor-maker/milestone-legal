@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Milestone: your fitness goal, planned day by day</title>
+<meta name="description" content="Tell Milestone your fitness goal and where you're starting. Cliff, your coach, builds an honest day-by-day plan with phases, milestones and a test day. Free to start on the App Store.">
+<meta name="theme-color" content="#0E1013">
+<meta property="og:title" content="Milestone: your fitness goal, planned day by day">
+<meta property="og:description" content="Bench 225. First 5K. First pull-up. Tell Cliff your goal and get the plan.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://tjmauthor-maker.github.io/milestone-legal/img/icon-180.png">
+<meta name="apple-itunes-app" content="app-id=6841691746">
+<link rel="icon" type="image/png" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<style>
+  @font-face { font-family: "BC"; src: url("fonts/BarlowCondensed_800ExtraBold.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "B"; font-weight: 500; src: url("fonts/Barlow_500Medium.ttf") format("truetype"); font-display: swap; }
+  @font-face { font-family: "B"; font-weight: 700; src: url("fonts/Barlow_700Bold.ttf") format("truetype"); font-display: swap; }
+  :root { --bg:#0E1013; --surface:#15181D; --border:#2A2F37; --text:#F0F2F5; --soft:#B3BAC4; --muted:#8C94A1; --ember:#FF5A1F; --cyan:#38D6FF; --green:#2FD27A; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: var(--bg); color: var(--soft); font: 500 18px/1.6 "B", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  a { color: var(--ember); }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 22px; }
+  h1, h2, h3 { font-family: "BC", "Arial Narrow", sans-serif; text-transform: uppercase; color: var(--text); margin: 0; letter-spacing: .3px; }
+  .em { color: var(--ember); }
+  .kicker { font-weight: 700; font-size: 14px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--ember); }
+
+  header { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+  .brand { font-family: "BC"; font-size: 24px; letter-spacing: 2px; color: var(--text); text-decoration: none; text-transform: uppercase; }
+  .brand b { color: var(--ember); font-weight: normal; }
+  header nav a { color: var(--muted); text-decoration: none; font-size: 15px; margin-left: 20px; }
+  header nav a:hover { color: var(--text); }
+
+  .hero { position: relative; overflow: hidden; }
+  .hero .wrap { display: grid; grid-template-columns: 1.1fr .9fr; gap: 40px; align-items: center; padding-top: 40px; padding-bottom: 80px; }
+  .hero h1 { font-size: clamp(52px, 8vw, 92px); line-height: .92; margin-top: 14px; }
+  .hero p.lead { font-size: 21px; margin: 22px 0 30px; max-width: 520px; }
+  .store { display: inline-flex; align-items: center; gap: 12px; background: var(--text); color: var(--bg); text-decoration: none; border-radius: 14px; padding: 14px 22px; font-weight: 700; font-size: 18px; }
+  .store svg { width: 24px; height: 24px; }
+  .store small { display: block; font-size: 12px; font-weight: 500; line-height: 1; }
+  .note { font-size: 15px; color: var(--muted); margin-top: 14px; }
+  .goals { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+  .goals span { border: 1.5px solid var(--border); border-radius: 999px; padding: 6px 14px; font-size: 15px; color: var(--text); }
+  .hero-art { position: relative; height: 520px; }
+  .hero-art .disc { position: absolute; width: 420px; height: 420px; border-radius: 50%; right: 0; top: 40px; background: #1B1F25; }
+  .hero-art img { position: absolute; width: 420px; right: 0; top: 30px; }
+
+  section { padding: 80px 0; border-top: 1px solid var(--border); }
+  section h2 { font-size: clamp(40px, 5.5vw, 60px); line-height: .95; margin-top: 10px; max-width: 760px; }
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; margin-top: 48px; }
+  .step .phone { border: 6px solid var(--border); border-radius: 34px; overflow: hidden; background: var(--bg); aspect-ratio: 9 / 16.5; }
+  .step .phone img { width: 100%; display: block; }
+  .step h3 { font-size: 30px; margin-top: 22px; }
+  .step h3 span { color: var(--ember); margin-right: 8px; }
+  .step p { margin: 8px 0 0; }
+
+  .features { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 44px; }
+  .card { background: var(--surface); border: 1.5px solid var(--border); border-radius: 22px; padding: 26px 28px; }
+  .card h3 { font-size: 28px; }
+  .card p { margin: 8px 0 0; }
+
+  .cliff { display: grid; grid-template-columns: 280px 1fr; gap: 40px; align-items: center; }
+  .cliff img { width: 100%; }
+  .cliff p { font-size: 20px; margin-top: 18px; max-width: 560px; }
+
+  .share { display: grid; grid-template-columns: 1fr 300px; gap: 48px; align-items: center; }
+  .share p { font-size: 20px; margin-top: 18px; max-width: 520px; }
+  .share img { width: 100%; border-radius: 22px; border: 1.5px solid var(--border); transform: rotate(2deg); box-shadow: 0 30px 70px rgba(0,0,0,.5); }
+  .faq details { border-bottom: 1px solid var(--border); padding: 20px 0; }
+  .faq summary { cursor: pointer; color: var(--text); font-weight: 700; font-size: 19px; list-style: none; display: flex; justify-content: space-between; gap: 20px; }
+  .faq summary::after { content: "+"; color: var(--ember); font-size: 24px; line-height: 1; }
+  .faq details[open] summary::after { content: "−"; }
+  .faq p { margin: 12px 0 0; max-width: 760px; }
+
+  .cta { text-align: center; }
+  .cta img { width: 220px; }
+  .cta h2 { margin: 10px auto 0; }
+  .cta p { margin: 16px 0 28px; }
+
+  footer { border-top: 1px solid var(--border); color: var(--muted); font-size: 15px; padding: 30px 0 50px; }
+  footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px; }
+  footer a { color: var(--muted); margin-right: 18px; }
+  .disclaimer { font-size: 13px; margin-top: 10px; max-width: 640px; }
+
+  @media (max-width: 820px) {
+    .hero .wrap { grid-template-columns: 1fr; padding-bottom: 40px; }
+    .hero-art { height: 320px; order: -1; }
+    .hero-art .disc { width: 280px; height: 280px; left: 50%; margin-left: -140px; top: 20px; }
+    .hero-art img { width: 280px; left: 50%; margin-left: -140px; top: 14px; }
+    .steps, .features { grid-template-columns: 1fr; }
+    .steps .phone { max-width: 320px; margin: 0 auto; }
+    .cliff, .share { grid-template-columns: 1fr; }
+    .share img { width: 240px; margin: 0 auto; }
+    .cliff img { width: 220px; margin: 0 auto; }
+    section { padding: 60px 0; }
+    header nav a.hide-sm { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="wrap" style="padding-top:0;padding-bottom:0;display:block">
+    <header>
+      <a class="brand" href="./">Milestone<b>.</b></a>
+      <nav><a class="hide-sm" href="#how">How it works</a><a class="hide-sm" href="#faq">FAQ</a><a href="#get">Get the app</a></nav>
+    </header>
+  </div>
+  <div class="wrap">
+    <div>
+      <div class="kicker">Your AI fitness coach</div>
+      <h1>Your goal,<br><span class="em">planned</span> day by day.</h1>
+      <p class="lead">Tell Cliff your fitness goal and where you're starting. He builds an honest plan with a real end date, then shows you exactly what to do today.</p>
+      <a class="store" href="https://apps.apple.com/app/apple-store/id6841691746?pt=129886701&amp;ct=website&amp;mt=8">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.4-3.69ZM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.69-1.28Z"/></svg>
+        <span><small>Download on the</small>App Store</span>
+      </a>
+      <div class="note">Free to start: the first 7 days of every plan are free.</div>
+      <div class="goals"><span>Bench 225</span><span>Run my first 5K</span><span>First pull-up</span><span>Lose 15 lb</span><span>Touch my toes</span></div>
+    </div>
+    <div class="hero-art"><div class="disc"></div><img src="img/cliff_victory.svg" alt="Cliff, Milestone's goat coach, celebrating"></div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <div class="kicker">How it works</div>
+    <h2>One goal. A plan with an <span class="em">end date</span>.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="phone"><img src="img/welcome.webp" alt="Milestone welcome screen" loading="lazy"></div>
+        <h3><span>1</span>Pick a goal</h3>
+        <p>Your goal, your level, how many days a week you can train and what equipment you have. About a minute.</p>
+      </div>
+      <div class="step">
+        <div class="phone"><img src="img/reveal.webp" alt="Plan reveal with the number of days, phases and milestones" loading="lazy"></div>
+        <h3><span>2</span>Get an honest plan</h3>
+        <p>Cliff decides how many days it should really take, then splits it into phases, milestones and a test day at the end.</p>
+      </div>
+      <div class="step">
+        <div class="phone"><img src="img/day.webp" alt="A day's workout checklist" loading="lazy"></div>
+        <h3><span>3</span>Do today</h3>
+        <p>Open the app, see today's exact sets, reps and paces, check them off. Build the streak, earn XP, hit the milestones.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Built around you</div>
+    <h2>Not a template. <span class="em">Your</span> plan.</h2>
+    <div class="features">
+      <div class="card"><h3>Fits your week</h3><p>1 to 7 days a week, 20 to 90 minutes a session. Full gym, home setup or just bodyweight.</p></div>
+      <div class="card"><h3>Honest about timelines</h3><p>If a goal isn't realistic, Cliff says so and plans a safe version. No "abs in 30 days".</p></div>
+      <div class="card"><h3>Works around injuries</h3><p>Tell it about a bad knee or a sore shoulder and the plan works around it.</p></div>
+      <div class="card"><h3>Life happens</h3><p>Sick or away? Take a break and the plan and your streak wait. Missed a few days? Pick up where you left off. Reminders at the time you choose.</p></div>
+      <div class="card"><h3>A coach between sets</h3><p>One set at a time with a rest timer. Cliff suggests the weight from your last session and shows which plates go on the bar.</p></div>
+      <div class="card"><h3>Bench taken? Short on time?</h3><p>Swap an exercise for one with the same movement, or do a shorter version of today. Your progress chart keeps every number.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap share">
+    <div>
+      <div class="kicker">Say it out loud</div>
+      <h2>Post your plan. <span class="em">Then do it.</span></h2>
+      <p>Share your plan to your Story in one tap: your goal, how many days Cliff gave you, and your test day. Then let your friends follow along.</p>
+    </div>
+    <img src="img/share-plan.webp" alt="A shared Milestone plan: Bench press 225 lb, 98 days" loading="lazy">
+  </div>
+</section>
+
+<section>
+  <div class="wrap cliff">
+    <img src="img/cliff_lift.svg" alt="Cliff lifting a barbell">
+    <div>
+      <div class="kicker">Meet your coach</div>
+      <h2>Cliff is a <span class="em">goat</span>.</h2>
+      <p>A mountain goat in a tank top who runs, lifts and celebrates every finished workout with you. He has heard every excuse, and he has an answer for all of them.</p>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="wrap">
+    <div class="kicker">FAQ</div>
+    <h2>Questions</h2>
+    <div style="margin-top:30px">
+      <details><summary>Is Milestone free?</summary><p>The first 7 days of every plan are free, no card needed. Milestone Premium unlocks the rest of your plan, every phase and milestone. You'll see the price in your currency in the app before you subscribe, and you can cancel anytime in your App Store settings.</p></details>
+      <details><summary>What goals does it work for?</summary><p>Strength (a lift and a number), running (your first 5K, a faster mile), bodyweight skills (pull-ups, push-ups), weight loss, mobility and general fitness. Goals that aren't about fitness get politely turned down.</p></details>
+      <details><summary>How does the AI build my plan?</summary><p>Your onboarding answers go to our AI provider to write the plan, and the app asks your permission on its own screen before anything is sent. The plan comes back with a number of days, phases, milestones and every day's tasks. Details are in the <a href="privacy">privacy policy</a>.</p></details>
+      <details><summary>Is it on Android?</summary><p>Right now Milestone is on iPhone. Follow along on Instagram or TikTok to hear about anything new.</p></details>
+      <details><summary>Is this medical advice?</summary><p>No. Milestone gives general fitness guidance. Check with a doctor before starting a new program, especially with an injury or a health condition.</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="get" class="cta">
+  <div class="wrap">
+    <img src="img/cliff_flex.svg" alt="Cliff flexing">
+    <h2>What's your <span class="em">goal</span>?</h2>
+    <p>Tell Cliff. Get the plan. Start today.</p>
+    <a class="store" href="https://apps.apple.com/app/apple-store/id6841691746?pt=129886701&amp;ct=website&amp;mt=8">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.62c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.76 2.28-1.6 2.78-.41 6.9 1.15 9.16.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.78.74 2.99.72 1.24-.02 2.02-1.12 2.77-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.4-3.69ZM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.59.68-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.69-1.28Z"/></svg>
+      <span><small>Download on the</small>App Store</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <a href="privacy">Privacy</a><a href="terms">Terms</a><a href="mailto:support.milestone.ai@gmail.com">Support</a>
+      <div class="disclaimer">Milestone gives general fitness guidance, not medical advice. Apple and the App Store are trademarks of Apple Inc.</div>
+    </div>
+    <div>© 2026 Milestone</div>
+  </div>
+</footer>
+
+</body>
+</html>
