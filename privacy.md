@@ -5,7 +5,7 @@ permalink: /privacy
 ---
 
 
-_Last updated: December 12, 2026_
+_Last updated: December 25, 2026_
 
 Milestone ("we", "us") is a fitness goal app operated by Teefy Mulcahy, Michigan, United States. This policy explains what we collect, why, and the choices you have. Questions: support.milestone.ai@gmail.com.
 
@@ -41,8 +41,8 @@ We don't use advertising or ad tracking, we don't track your location, and we do
 Milestone's personalized plans are written by Claude, an AI service made by **Anthropic, PBC**, a separate company.
 
 - **We ask first.** Before a plan is built, the app shows a screen with the answers that would be sent and who would receive them. Nothing is sent to Anthropic unless you tap Allow. We ask again each time a new plan is built.
-- **What is sent:** your first name, goal and goal type, where you're starting from, experience level, training days and minutes, equipment, and, if you gave them, your age, injuries or limitations, and why the goal matters to you. You type or choose all of this during onboarding.
-- **What is not sent:** your email address, account identifier, payment details and workout progress.
+- **What is sent:** your first name, goal and goal type, where you're starting from, experience level, training days and minutes, equipment, and, if you gave them, your age, injuries or limitations, and why the goal matters to you. You type or choose these during onboarding. If you change your plan, or start a new goal after finishing one, "where you're starting from" also includes how many workouts you finished and up to four of your best logged lifts. The permission screen shows the exact text before anything is sent.
+- **What is not sent:** your email address, account identifier and payment details, or any other workout history.
 - **What it's used for:** writing your plan. Under Anthropic's commercial terms, it may not train its models on this information.
 - **If you don't allow it:** you can still use Milestone with a general sample plan made on your device, without AI.
 
@@ -52,7 +52,7 @@ We share data only with the service providers needed to run the app. We only use
 
 | Provider | What they receive | Why |
 |---|---|---|
-| Anthropic (AI service) | Your onboarding answers, only with your permission | Writing your plan |
+| Anthropic (AI service) | Your answers and, when you change plans or goals, a short summary of your workouts, only with your permission | Writing your plan |
 | Supabase | Account details, profile, plan and progress | Storing your account |
 | RevenueCat | Purchase records and an app user ID | Managing subscriptions |
 | Apple / Google | Sign-in and payment details, under their own privacy policies | Sign-in and payments |
