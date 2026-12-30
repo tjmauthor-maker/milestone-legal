@@ -5,7 +5,7 @@ permalink: /terms
 ---
 
 
-_Last updated: December 2, 2026_
+_Last updated: December 30, 2026_
 
 These terms are an agreement between you and Teefy Mulcahy ("we", "us") for your use of the Milestone app and related services ("Milestone"). By using Milestone, you agree to them. If you don't agree, don't use the app.
 
@@ -23,7 +23,7 @@ Plans are created by an AI model based on what you tell us. They can contain mis
 
 ## 3. Eligibility and accounts
 
-You must be at least 13 years old (or the minimum age in your country) to use Milestone. If you're under 18, you need a parent's or guardian's permission. You're responsible for activity on your account and for keeping your Apple or Google sign-in secure.
+You must be at least 13 years old (or the minimum age in your country) to use Milestone. If you're under 18, you need a parent's or guardian's permission, and we ask you to confirm it in the app. You're responsible for activity on your account and for keeping your Apple or Google sign-in secure.
 
 ## 4. Milestone Premium (subscription)
 
@@ -31,7 +31,7 @@ You must be at least 13 years old (or the minimum age in your country) to use Mi
 - Payment is charged to your Apple ID or Google Play account when you confirm the purchase.
 - **The subscription renews automatically each month** unless you cancel at least 24 hours before the end of the current period. Your account is charged for renewal within 24 hours before the period ends.
 - Manage or cancel your subscription in your App Store or Google Play account settings. Deleting the app or your Milestone account does not cancel it.
-- If a free trial is offered, any unused part of it ends when you purchase a subscription.
+- New subscribers may be offered a free trial, for example 1 week. **When it ends, the subscription starts automatically and you're charged $4.99 per month (or the price shown in the app for your region)**, unless you cancel at least 24 hours before the trial ends.
 - Refunds are handled by Apple or Google under their policies.
 - We may change prices or Premium features; price changes will be communicated in advance as required by Apple and Google.
 
